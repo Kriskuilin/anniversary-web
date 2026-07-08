@@ -1,0 +1,125 @@
+<h2>6 种照片排版风格对比</h2>
+<p class="subtitle">以下是同一组照片（5张）在不同布局下的效果 — 点击选择一个你喜欢的风格</p>
+
+<div class="section">
+  <h3>风格 A：Bento Grid（便当盒网格）</h3>
+  <p>不对称但有平衡感，大图+小图组合，Apple/Pinterest 风格</p>
+  <div class="mockup">
+    <div class="mockup-header">A — Bento Grid</div>
+    <div class="mockup-body">
+      <div style="display: grid; grid-template-columns: 1.5fr 1fr; grid-template-rows: 160px 120px 160px; gap: 8px; max-width: 600px;">
+        <div class="placeholder" style="height:100%; grid-row: span 2; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">📷 主图</div>
+        <div class="placeholder" style="height:100%; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">📷</div>
+        <div class="placeholder" style="height:100%; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">📷</div>
+        <div class="placeholder" style="height:100%; grid-column: span 2; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px;">📷 宽图</div>
+        <div class="placeholder" style="height:100%; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">📷</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>风格 B：Horizontal Scroll（横向滚动条）</h3>
+  <p>照片排成一行左右滑动，不占纵向空间，适合"一组照片"</p>
+  <div class="mockup">
+    <div class="mockup-header">B — Horizontal Scroll &larr; &rarr;</div>
+    <div class="mockup-body">
+      <div style="display: flex; gap: 12px; overflow-x: auto; padding: 8px 0; max-width: 600px;">
+        <div class="placeholder" style="min-width: 200px; height: 180px; background: linear-gradient(135deg, #667eea, #764ba2); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white;">📷 1</div>
+        <div class="placeholder" style="min-width: 260px; height: 180px; background: linear-gradient(135deg, #f093fb, #f5576c); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white;">📷 2</div>
+        <div class="placeholder" style="min-width: 180px; height: 180px; background: linear-gradient(135deg, #4facfe, #00f2fe); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white;">📷 3</div>
+        <div class="placeholder" style="min-width: 220px; height: 180px; background: linear-gradient(135deg, #43e97b, #38f9d7); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white;">📷 4</div>
+        <div class="placeholder" style="min-width: 240px; height: 180px; background: linear-gradient(135deg, #fa709a, #fee140); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white;">📷 5</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>风格 C：Uniform Grid（整齐网格）</h3>
+  <p>所有照片裁剪成统一比例（1:1 方形），像 Instagram 主页一样干净整齐</p>
+  <div class="mockup">
+    <div class="mockup-header">C — Uniform Square Grid</div>
+    <div class="mockup-body">
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-width: 500px;">
+        <div class="placeholder" style="aspect-ratio: 1; background: linear-gradient(135deg, #667eea, #764ba2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white;">📷</div>
+        <div class="placeholder" style="aspect-ratio: 1; background: linear-gradient(135deg, #f093fb, #f5576c); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white;">📷</div>
+        <div class="placeholder" style="aspect-ratio: 1; background: linear-gradient(135deg, #4facfe, #00f2fe); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white;">📷</div>
+        <div class="placeholder" style="aspect-ratio: 1; background: linear-gradient(135deg, #43e97b, #38f9d7); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white;">📷</div>
+        <div class="placeholder" style="aspect-ratio: 1; background: linear-gradient(135deg, #fa709a, #fee140); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white;">📷</div>
+        <div class="placeholder" style="aspect-ratio: 1; background: #333; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #666;">+N</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>风格 D：Film Strip（胶片条）</h3>
+  <p>照片带有白边/胶片框，像冲洗出来的相片，温暖有质感</p>
+  <div class="mockup">
+    <div class="mockup-header">D — Film Strip Style</div>
+    <div class="mockup-body">
+      <div style="display: flex; gap: 16px; flex-wrap: wrap; max-width: 600px; padding: 12px; background: #1a1a1a;">
+        <div style="background: white; padding: 8px 8px 28px 8px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.4); transform: rotate(-2deg); width: 140px;">
+          <div class="placeholder" style="width: 124px; height: 90px; background: linear-gradient(135deg, #667eea, #764ba2);"></div>
+        </div>
+        <div style="background: white; padding: 8px 8px 28px 8px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.4); transform: rotate(1deg); width: 140px;">
+          <div class="placeholder" style="width: 124px; height: 90px; background: linear-gradient(135deg, #f093fb, #f5576c);"></div>
+        </div>
+        <div style="background: white; padding: 8px 8px 28px 8px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.4); transform: rotate(-1deg); width: 140px;">
+          <div class="placeholder" style="width: 124px; height: 90px; background: linear-gradient(135deg, #4facfe, #00f2fe);"></div>
+        </div>
+        <div style="background: white; padding: 8px 8px 28px 8px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.4); transform: rotate(2deg); width: 140px;">
+          <div class="placeholder" style="width: 124px; height: 90px; background: linear-gradient(135deg, #43e97b, #38f9d7);"></div>
+        </div>
+        <div style="background: white; padding: 8px 8px 28px 8px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.4); transform: rotate(-1.5deg); width: 140px;">
+          <div class="placeholder" style="width: 124px; height: 90px; background: linear-gradient(135deg, #fa709a, #fee140);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>风格 E：Staggered Cards（交错卡片）</h3>
+  <p>照片左右交替偏置，打破横向对齐，有节奏感</p>
+  <div class="mockup">
+    <div class="mockup-header">E — Staggered Alternating</div>
+    <div class="mockup-body">
+      <div style="max-width: 500px;">
+        <div style="display: flex; justify-content: flex-start; margin-bottom: 12px;">
+          <div class="placeholder" style="width: 280px; height: 160px; background: linear-gradient(135deg, #667eea, #764ba2); border-radius: 12px;"></div>
+        </div>
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 12px;">
+          <div class="placeholder" style="width: 240px; height: 140px; background: linear-gradient(135deg, #f093fb, #f5576c); border-radius: 12px;"></div>
+        </div>
+        <div style="display: flex; justify-content: flex-start; margin-bottom: 12px;">
+          <div class="placeholder" style="width: 300px; height: 170px; background: linear-gradient(135deg, #4facfe, #00f2fe); border-radius: 12px;"></div>
+        </div>
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 12px;">
+          <div class="placeholder" style="width: 220px; height: 130px; background: linear-gradient(135deg, #43e97b, #38f9d7); border-radius: 12px;"></div>
+        </div>
+        <div style="display: flex; justify-content: flex-start;">
+          <div class="placeholder" style="width: 260px; height: 150px; background: linear-gradient(135deg, #fa709a, #fee140); border-radius: 12px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>风格 F：Collage（拼贴画）</h3>
+  <p>照片有重叠、有层次，像把实体照片铺在桌面上，手工感强</p>
+  <div class="mockup">
+    <div class="mockup-header">F — Layered Collage</div>
+    <div class="mockup-body">
+      <div style="position: relative; height: 300px; max-width: 500px;">
+        <div class="placeholder" style="position: absolute; left: 0; top: 10px; width: 180px; height: 130px; background: linear-gradient(135deg, #667eea, #764ba2); border-radius: 8px; box-shadow: 4px 4px 12px rgba(0,0,0,0.3); transform: rotate(-3deg); z-index: 1;"></div>
+        <div class="placeholder" style="position: absolute; left: 130px; top: 0; width: 200px; height: 140px; background: linear-gradient(135deg, #f093fb, #f5576c); border-radius: 8px; box-shadow: 4px 4px 12px rgba(0,0,0,0.3); transform: rotate(2deg); z-index: 2;"></div>
+        <div class="placeholder" style="position: absolute; left: 70px; top: 120px; width: 220px; height: 150px; background: linear-gradient(135deg, #4facfe, #00f2fe); border-radius: 8px; box-shadow: 4px 4px 12px rgba(0,0,0,0.3); transform: rotate(-1deg); z-index: 3;"></div>
+        <div class="placeholder" style="position: absolute; right: 20px; top: 100px; width: 150px; height: 110px; background: linear-gradient(135deg, #43e97b, #38f9d7); border-radius: 8px; box-shadow: 4px 4px 12px rgba(0,0,0,0.3); transform: rotate(4deg); z-index: 4;"></div>
+        <div class="placeholder" style="position: absolute; left: 160px; top: 200px; width: 170px; height: 120px; background: linear-gradient(135deg, #fa709a, #fee140); border-radius: 8px; box-shadow: 4px 4px 12px rgba(0,0,0,0.3); transform: rotate(-2deg); z-index: 5;"></div>
+      </div>
+    </div>
+  </div>
+</div>

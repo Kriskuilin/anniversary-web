@@ -1,0 +1,101 @@
+<h2>胶片风格 × 图文双栏 — 融合方式</h2>
+<p class="subtitle">你选了胶片风格（D），现在看看它怎么和现有的「左文字、右照片」布局结合</p>
+
+<div class="section">
+  <h3>方案 1：照片栏内胶片排列</h3>
+  <p>照片保持在右侧栏内，加白框 + 微旋转。简单直接，不影响现有布局结构。</p>
+  <div class="mockup">
+    <div class="mockup-header">方案 1 — 栏内胶片</div>
+    <div class="mockup-body" style="background: #0d0d0d; padding: 24px;">
+      <div style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 28px; max-width: 620px; margin: 0 auto;">
+        <!-- Text column -->
+        <div style="color: #ccc; padding-top: 8px;">
+          <div style="color: #888; font-size: 12px; margin-bottom: 4px;">2024.01.15</div>
+          <div style="color: #fff; font-size: 16px; font-weight: 600; margin-bottom: 8px; border-left: 3px solid #f5576c; padding-left: 10px;">北海之旅</div>
+          <div style="font-size: 12px; color: #999; line-height: 1.5;">第一次一起看海，涠洲岛的日落美得不像话...</div>
+        </div>
+        <!-- Film photos column -->
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+          <div style="background: #fff; padding: 6px 6px 20px 6px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.5); transform: rotate(-2deg); width: 120px;">
+            <div class="placeholder" style="width:108px; height:80px; background: linear-gradient(135deg, #667eea, #764ba2);"></div>
+          </div>
+          <div style="background: #fff; padding: 6px 6px 20px 6px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.5); transform: rotate(1.5deg); width: 120px;">
+            <div class="placeholder" style="width:108px; height:80px; background: linear-gradient(135deg, #4facfe, #00f2fe);"></div>
+          </div>
+          <div style="background: #fff; padding: 6px 6px 20px 6px; border-radius: 2px; box-shadow: 2px 2px 8px rgba(0,0,0,0.5); transform: rotate(-1deg); width: 120px;">
+            <div class="placeholder" style="width:108px; height:80px; background: linear-gradient(135deg, #43e97b, #38f9d7);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>方案 2：胶片跨出双栏</h3>
+  <p>照片突破右侧栏边界，像一条真正的胶片带横跨页面。视觉冲击力更强，适合 milestone 事件。</p>
+  <div class="mockup">
+    <div class="mockup-header">方案 2 — 胶片跨栏</div>
+    <div class="mockup-body" style="background: #0d0d0d; padding: 24px;">
+      <div style="max-width: 620px; margin: 0 auto;">
+        <!-- Text above -->
+        <div style="color: #ccc; margin-bottom: 16px;">
+          <div style="color: #888; font-size: 12px; margin-bottom: 4px;">2024.01.15</div>
+          <div style="color: #fff; font-size: 16px; font-weight: 600; margin-bottom: 8px; border-left: 3px solid #f5576c; padding-left: 10px;">北海之旅</div>
+          <div style="font-size: 12px; color: #999; line-height: 1.5;">第一次一起看海，涠洲岛的日落美得不像话...</div>
+        </div>
+        <!-- Film strip breaking out -->
+        <div style="display: flex; gap: 14px; overflow-x: auto; padding: 12px 0; margin: 0 -60px;">
+          <div style="background: #fff; padding: 7px 7px 24px 7px; border-radius: 2px; box-shadow: 2px 3px 10px rgba(0,0,0,0.5); transform: rotate(-2deg); min-width: 150px;">
+            <div class="placeholder" style="width:136px; height:100px; background: linear-gradient(135deg, #667eea, #764ba2);"></div>
+          </div>
+          <div style="background: #fff; padding: 7px 7px 24px 7px; border-radius: 2px; box-shadow: 2px 3px 10px rgba(0,0,0,0.5); transform: rotate(1deg); min-width: 150px;">
+            <div class="placeholder" style="width:136px; height:100px; background: linear-gradient(135deg, #f093fb, #f5576c);"></div>
+          </div>
+          <div style="background: #fff; padding: 7px 7px 24px 7px; border-radius: 2px; box-shadow: 2px 3px 10px rgba(0,0,0,0.5); transform: rotate(-1.5deg); min-width: 150px;">
+            <div class="placeholder" style="width:136px; height:100px; background: linear-gradient(135deg, #4facfe, #00f2fe);"></div>
+          </div>
+          <div style="background: #fff; padding: 7px 7px 24px 7px; border-radius: 2px; box-shadow: 2px 3px 10px rgba(0,0,0,0.5); transform: rotate(2deg); min-width: 150px;">
+            <div class="placeholder" style="width:136px; height:100px; background: linear-gradient(135deg, #43e97b, #38f9d7);"></div>
+          </div>
+          <div style="background: #fff; padding: 7px 7px 24px 7px; border-radius: 2px; box-shadow: 2px 3px 10px rgba(0,0,0,0.5); transform: rotate(-1deg); min-width: 150px;">
+            <div class="placeholder" style="width:136px; height:100px; background: linear-gradient(135deg, #fa709a, #fee140);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>方案 3：混合 — 普通事件栏内胶片 · Milestone 跨栏展示</h3>
+  <p>日常事件用方案1（栏内），重要事件（官宣、旅行、毕业）用方案2（跨栏）。张弛有度。</p>
+  <div class="mockup">
+    <div class="mockup-header">方案 3 — 混合双模式</div>
+    <div class="mockup-body" style="background: #0d0d0d; padding: 24px;">
+      <div style="max-width: 500px; margin: 0 auto;">
+        <div style="color: #888; font-size: 11px; text-transform: uppercase; margin-bottom: 12px;">↑ 普通事件：栏内胶片</div>
+        <div style="display: flex; gap: 8px; margin-bottom: 28px; justify-content: center;">
+          <div style="background: #fff; padding: 4px 4px 14px 4px; border-radius: 2px; transform: rotate(-2deg); width: 80px;">
+            <div class="placeholder" style="width:72px; height:54px; background: linear-gradient(135deg, #667eea, #764ba2);"></div>
+          </div>
+          <div style="background: #fff; padding: 4px 4px 14px 4px; border-radius: 2px; transform: rotate(1deg); width: 80px;">
+            <div class="placeholder" style="width:72px; height:54px; background: linear-gradient(135deg, #f093fb, #f5576c);"></div>
+          </div>
+        </div>
+        <div style="color: #888; font-size: 11px; text-transform: uppercase; margin-bottom: 12px;">↓ Milestone 事件：跨栏大胶片</div>
+        <div style="display: flex; gap: 12px; overflow-x: auto; padding: 8px 0; margin: 0 -30px;">
+          <div style="background: #fff; padding: 6px 6px 20px 6px; border-radius: 2px; transform: rotate(-2deg); min-width: 130px;">
+            <div class="placeholder" style="width:118px; height:86px; background: linear-gradient(135deg, #43e97b, #38f9d7);"></div>
+          </div>
+          <div style="background: #fff; padding: 6px 6px 20px 6px; border-radius: 2px; transform: rotate(1.5deg); min-width: 130px;">
+            <div class="placeholder" style="width:118px; height:86px; background: linear-gradient(135deg, #fa709a, #fee140);"></div>
+          </div>
+          <div style="background: #fff; padding: 6px 6px 20px 6px; border-radius: 2px; transform: rotate(-1deg); min-width: 130px;">
+            <div class="placeholder" style="width:118px; height:86px; background: linear-gradient(135deg, #4facfe, #00f2fe);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
